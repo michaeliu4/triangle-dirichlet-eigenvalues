@@ -1,0 +1,54 @@
+# Analytic notes
+
+These files retain local equation numbers and notation. Read [GUIDE.md](../GUIDE.md) for the exact role and scope of each argument. Only the local estimates specified there enter the main classification.
+
+- [Removing the inner-disk majorant argument](ANGULAR-030-OPTIONAL-ADDENDUM.md) (`ANGULAR-030-OPTIONAL-ADDENDUM.md`).
+- [Angular order through radius 3/10: a moving orthogonal complement](ANGULAR-INVERSE-THREE-TENTHS.md) (`ANGULAR-INVERSE-THREE-TENTHS.md`).
+- [Broad companion sector, angular sign, and union across the seam](BOTH-INNER-SECTORS-INJECTIVITY.md) (`BOTH-INNER-SECTORS-INJECTIVITY.md`).
+- [The broad arm to eight-fifths: resolving the singular apex](BROAD-EIGHT-FIFTHS-DUFFY.md) (`BROAD-EIGHT-FIFTHS-DUFFY.md`).
+- [Broad-sector continuation with an affine fourth-tone barrier](BROAD-INTERIOR-SECTOR-EXTENSION.md) (`BROAD-INTERIOR-SECTOR-EXTENSION.md`).
+- [A twelve-control Jacobi fourth-tone barrier for the broad arm](BROAD-JACOBI-FOURTH-LEVEL-BARRIER.md) (`BROAD-JACOBI-FOURTH-LEVEL-BARRIER.md`).
+- [Broad arm to seven-fifths: a shear-weighted flux estimate](BROAD-SEVEN-FIFTHS-DUFFY.md) (`BROAD-SEVEN-FIFTHS-DUFFY.md`).
+- [Three-halves continuation on the broad side](BROAD-THREE-HALVES-DUFFY.md) (`BROAD-THREE-HALVES-DUFFY.md`).
+- [A one-variable continuation of the true broad-wall orientation](BROAD-WALL-FINITE-WELDED-EXTENSION.md) (`BROAD-WALL-FINITE-WELDED-EXTENSION.md`).
+- [A single finite-cap curvature certificate through zero tilt and vanishing aperture](CENTRAL-CENTERED-CAP-CURVATURE.md) (`CENTRAL-CENTERED-CAP-CURVATURE.md`).
+- [A shorter virtual-sector comparison for the fourth tone](CENTRAL-FIFTEEN-SECTOR-GAP.md) (`CENTRAL-FIFTEEN-SECTOR-GAP.md`).
+- [Actual central pointed sector through the first-ratio threshold 6/5](CENTRAL-FIXED-TIP-FIFTHS-ORIENTATION.md) (`CENTRAL-FIXED-TIP-FIFTHS-ORIENTATION.md`).
+- [A uniform 2.85 tangent gap on the central logarithmic cap](CENTRAL-LOG-CAP-TANGENT-GAP.md) (`CENTRAL-LOG-CAP-TANGENT-GAP.md`).
+- [Antisymmetric square gap and a uniform finite-aperture middle-slope theorem](CENTRAL-MIDDLE-SLOPE-CURVATURE.md) (`CENTRAL-MIDDLE-SLOPE-CURVATURE.md`).
+- [Signed projective curvature on a three-parameter family of true pointed caps](FINITE-POINTED-CAP-CURVATURE.md) (`FINITE-POINTED-CAP-CURVATURE.md`).
+- [Finite-height orientation on a substantial thin wedge](FINITE-THIN-ARM-ORIENTATION.md) (`FINITE-THIN-ARM-ORIENTATION.md`).
+- [Finite first-angular phase enclosures in the physical run](FIRST-ANGULAR-BESSEL-PHASE.md) (`FIRST-ANGULAR-BESSEL-PHASE.md`).
+- [Fixed-tip angular transport at finite height](FIXED-TIP-QUARTERS-ORIENTATION.md) (`FIXED-TIP-QUARTERS-ORIENTATION.md`).
+- [Two continuous continuations and the first-ratio threshold 23/20](GLOBAL-UNIQUENESS-23-20.md) (`GLOBAL-UNIQUENESS-23-20.md`).
+- [Tilted broad sector and the seven-fourths determination theorem](GLOBAL-UNIQUENESS-SEVEN-FOURTHS.md) (`GLOBAL-UNIQUENESS-SEVEN-FOURTHS.md`).
+- [Direct orientation ledger on the entire inner disk](INNER-ORIENTATION-LEDGER.md) (`INNER-ORIENTATION-LEDGER.md`).
+- [A physical two-arm strip, and a uniform compact-wedge third-to-fourth gap](PHYSICAL-THIN-WEDGE-GAPS.md) (`PHYSICAL-THIN-WEDGE-GAPS.md`).
+- [A larger analytic Dirichlet margin and smaller three-sample window on the pointed cap](POINTED-CAP-ENERGY-WINDOW.md) (`POINTED-CAP-ENERGY-WINDOW.md`).
+- [A finite pointed orientation by opposite-sector affine support](POINTED-FINITE-AFFINE-SUPPORT.md) (`POINTED-FINITE-AFFINE-SUPPORT.md`).
+- [Signed projective curvature for the finite-slope pointed family](POINTED-FINITE-SLOPE-FAMILY.md) (`POINTED-FINITE-SLOPE-FAMILY.md`).
+- [The first cap correction reinforces intrinsic curvature](POINTED-FIRST-CAP-CORRECTION.md) (`POINTED-FIRST-CAP-CORRECTION.md`).
+- [Uniform large-slope curvature by a recentered sector and a frozen seam](POINTED-FROZEN-SECTOR-TAIL.md) (`POINTED-FROZEN-SECTOR-TAIL.md`).
+- [Opposite-tip trial and a signed high-channel correction for the pointed cap](POINTED-OPPOSITE-SECTOR-TRIAL.md) (`POINTED-OPPOSITE-SECTOR-TRIAL.md`).
+- [Mapping the remaining pointed sector and cutting off its large-slope end](POINTED-RATIO-COVERAGE-MAP.md) (`POINTED-RATIO-COVERAGE-MAP.md`).
+- [Pointed cap: a pole-free two-forcing test and a uniform limiting margin](POINTED-VIRTUAL-CAP-JET.md) (`POINTED-VIRTUAL-CAP-JET.md`).
+- [Equilateral reference modes and moment integrals](RADIAL-LOG-GAP-POINT-30.md) (`RADIAL-LOG-GAP-POINT-30.md`).
+- [An Appell current and the projective pressure curve for an actual triangle](SMALL-FIXED-TIP-APPELL-SAMPLES.md) (`SMALL-FIXED-TIP-APPELL-SAMPLES.md`).
+- [Finite fixed-tip cap: a pole-free Dirichlet chart and exact monotonicity of the virtual phase](SMALL-FIXED-TIP-DIRICHLET-CAP.md) (`SMALL-FIXED-TIP-DIRICHLET-CAP.md`).
+- [A crossing-safe tall sector by paired cluster differentiation](TALL-CLUSTER-THROUGH-CROSSING.md) (`TALL-CLUSTER-THROUGH-CROSSING.md`).
+- [The eight-fifths continuation: tall sector beyond the third-tone switch](TALL-EIGHT-FIFTHS-CONTINUATION.md) (`TALL-EIGHT-FIFTHS-CONTINUATION.md`).
+- [From the tall wall into the chamber: a paired sector and an enlarged injective set](TALL-INTERIOR-SECTOR-INJECTIVITY.md) (`TALL-INTERIOR-SECTOR-INJECTIVITY.md`).
+- [Jacobi spectral barriers on the tall seven-fifths arm](TALL-JACOBI-FOURTH-LEVEL-BARRIER.md) (`TALL-JACOBI-FOURTH-LEVEL-BARRIER.md`).
+- [Seven-fifths continuation on the tall side by a doubly graded Duffy map](TALL-SEVEN-FIFTHS-DUFFY.md) (`TALL-SEVEN-FIFTHS-DUFFY.md`).
+- [Three-halves continuation on the tall side: a signed angular defect](TALL-THREE-HALVES-CONTINUATION.md) (`TALL-THREE-HALVES-CONTINUATION.md`).
+- [Tilted continuation of the tall cluster arm](TALL-TILTED-SECTOR-CONTINUATION.md) (`TALL-TILTED-SECTOR-CONTINUATION.md`).
+- [Fixed-aperture asymptotic cone for the two log ratios](THIN-AIRY-LOG-CONE.md) (`THIN-AIRY-LOG-CONE.md`).
+- [The exact Airy tent behind the exponential cones](THIN-TWO-CONE-LIOUVILLE.md) (`THIN-TWO-CONE-LIOUVILLE.md`).
+- [A trans-seam bridge and the connected-boundary lemma](TRANS-SEAM-INJECTIVITY-BRIDGE.md) (`TRANS-SEAM-INJECTIVITY-BRIDGE.md`).
+- [Welding two arms at fixed product: strict first- and second-tone order](WELDED-ARM-ABSOLUTE-ORDER.md) (`WELDED-ARM-ABSOLUTE-ORDER.md`).
+- [A welded finite-height slab and the entire comparable arm arc](WELDED-COMPARABLE-ARM-SLAB.md) (`WELDED-COMPARABLE-ARM-SLAB.md`).
+- [Continuation at finite height to a 1:9 arm split](WELDED-ONE-NINTH-SLAB.md) (`WELDED-ONE-NINTH-SLAB.md`).
+- [Angular continuation to a shorter run of one tenth](WIDER-THIN-ARM-ORIENTATION.md) (`WIDER-THIN-ARM-ORIENTATION.md`).
+- [Optional elementary Airy inputs for other regional proofs](largeropening-self-contained-airy-extras.md) (`largeropening-self-contained-airy-extras.md`).
+- [A standalone fourth-tone comparison](largeropening-self-contained.md) (`largeropening-self-contained.md`).
+- [A compact cap chart for the outer thin corner](thin_compact_outer_cap.md) (`thin_compact_outer_cap.md`).

@@ -1,0 +1,182 @@
+[
+  {
+    "group": "Inner disk",
+    "name": "triangle_inner_compressions",
+    "source": "verification/triangle_inner_compressions.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_angular_030_replay_v3_optional",
+    "source": "verification/triangle_angular_030_replay_v3_optional.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_tall_sector",
+    "source": "verification/triangle_tall_sector.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_broad_sector",
+    "source": "verification/triangle_broad_sector.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_tall_cluster",
+    "source": "verification/triangle_tall_cluster.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_tall_tilted",
+    "source": "verification/triangle_tall_tilted.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_tall_eight_fifths",
+    "source": "verification/triangle_tall_eight_fifths.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_tall_three_halves",
+    "source": "verification/triangle_tall_three_halves.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_tall_seven_fifths",
+    "source": "verification/triangle_tall_seven_fifths.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_tall_jacobi_barrier",
+    "source": "verification/triangle_tall_jacobi_barrier.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_broad_sector_extension",
+    "source": "verification/triangle_broad_sector_extension.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_trans_seam",
+    "source": "verification/triangle_trans_seam.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_broad_tilted",
+    "source": "verification/triangle_broad_tilted.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_duffy_broad_schur",
+    "source": "verification/triangle_duffy_broad_schur.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_duffy_broad",
+    "source": "verification/triangle_duffy_broad.py",
+    "pinned": true
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_duffy_three_halves_schur",
+    "source": "verification/triangle_duffy_three_halves_schur.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_duffy_three_halves",
+    "source": "verification/triangle_duffy_three_halves.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_duffy_seven_fifths",
+    "source": "verification/triangle_duffy_seven_fifths.py",
+    "pinned": false
+  },
+  {
+    "group": "Inner disk",
+    "name": "triangle_broad_jacobi_barrier",
+    "source": "verification/triangle_broad_jacobi_barrier.py",
+    "pinned": false
+  },
+  {
+    "group": "Comparable arms",
+    "name": "triangle_welded_finite_slab",
+    "source": "verification/triangle_welded_finite_slab.py",
+    "pinned": false
+  },
+  {
+    "group": "Comparable arms",
+    "name": "triangle_welded_one_ninth",
+    "source": "verification/triangle_welded_one_ninth.py",
+    "pinned": false
+  },
+  {
+    "group": "Comparable arms",
+    "name": "thin_arm_orientation",
+    "source": "verification/thin_arm_orientation.py",
+    "pinned": true
+  },
+  {
+    "group": "Comparable arms",
+    "name": "thin_arm_extended",
+    "source": "verification/thin_arm_extended.py",
+    "pinned": true
+  },
+  {
+    "group": "Fixed apex",
+    "name": "triangle_fixed_tip_quarters",
+    "source": "verification/triangle_fixed_tip_quarters.py",
+    "pinned": false
+  },
+  {
+    "group": "Fixed apex",
+    "name": "triangle_fixed_tip_fifths",
+    "source": "verification/triangle_fixed_tip_fifths.py",
+    "pinned": false
+  },
+  {
+    "group": "Fixed apex",
+    "name": "triangle_fixed_tip_fifteen",
+    "source": "verification/triangle_fixed_tip_fifteen.py",
+    "pinned": false
+  },
+  {
+    "group": "Narrow caps",
+    "name": "triangle_central_cap",
+    "source": "verification/triangle_central_cap.py",
+    "pinned": false
+  },
+  {
+    "group": "Narrow caps",
+    "name": "triangle_central_curvature",
+    "source": "verification/triangle_central_curvature.py",
+    "pinned": false
+  },
+  {
+    "group": "Narrow caps",
+    "name": "thin_pointed_family",
+    "source": "verification/thin_pointed_family.py",
+    "pinned": false
+  },
+  {
+    "group": "Narrow caps",
+    "name": "triangle_frozen_sector",
+    "source": "verification/triangle_frozen_sector.py",
+    "pinned": false
+  }
+]

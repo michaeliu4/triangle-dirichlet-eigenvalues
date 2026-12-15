@@ -1,0 +1,19 @@
+{
+  "source_sha256": "96dfcd411e7f8fc5a7f78843bbf8112e787f301660c5569dd8acde0d80c04698",
+  "cpp_sha256": "99cb6fa709b7c31f44b2b9fea94ec75dcb223619d773944a4962226048f8c52c",
+  "program_returned_successfully": true,
+  "archive_sha256": "91a907d9a3c462cb376e37020aa542ec8f6a0a8ea25c34c9f35af948c9bd6bbb",
+  "shape": [
+    3,
+    433,
+    24,
+    20
+  ],
+  "dtype": "int64",
+  "scale": 1125899906842624,
+  "meaning": "Exact dyadic trial coefficients; integer U divided by scale. Load with allow_pickle=False.",
+  "kernel_input_sha256": "be70033860c3c99bf46cfbaa854d313e943597a84252498186327726a8dadf70",
+  "source": "../verification/thin_arm_orientation.py",
+  "archive": "thin_arm_orientation.npz",
+  "kernel_output": "thin_arm_orientation-kernel.txt"
+}

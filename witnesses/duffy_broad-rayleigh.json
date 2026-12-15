@@ -1,0 +1,88 @@
+{
+  "source_sha256": "bdb53e2dd74ed85eccbbb34aec8e0954d68da99e60c1ef4e7e07ea93157f0707",
+  "dyadic_denominator": 4503599627370496,
+  "ball_scale": 50216813883093446110686315385661331328818843555712276103168,
+  "basis_count": 329,
+  "archives": [
+    {
+      "path": "duffy_broad-rayleigh-row-0.npz",
+      "sha256": "895ee8289043c9d7bb62c3fed6459d43ca1a3ff33b078818f76b9306b522412d",
+      "shapes": {
+        "p": [
+          10,
+          10,
+          329
+        ],
+        "q": [
+          10,
+          10,
+          329
+        ],
+        "a": [
+          10,
+          10,
+          1
+        ]
+      },
+      "encoding": {
+        "p": "int64",
+        "q": "int64",
+        "a": "int64"
+      }
+    },
+    {
+      "path": "duffy_broad-rayleigh-row-1.npz",
+      "sha256": "528cbaa2c7323f4454716447f1b7a869284aedafe486b448a40e1421190c9446",
+      "shapes": {
+        "p": [
+          10,
+          10,
+          329
+        ],
+        "q": [
+          10,
+          10,
+          329
+        ],
+        "a": [
+          10,
+          10,
+          1
+        ]
+      },
+      "encoding": {
+        "p": "int64",
+        "q": "int64",
+        "a": "int64"
+      }
+    },
+    {
+      "path": "duffy_broad-rayleigh-row-2.npz",
+      "sha256": "9995e3f98dad26e9c993a1052da080f44da026a86e8f6d0269e8f2d7a03c66b5",
+      "shapes": {
+        "p": [
+          10,
+          10,
+          329
+        ],
+        "q": [
+          10,
+          10,
+          329
+        ],
+        "a": [
+          10,
+          10,
+          1
+        ]
+      },
+      "encoding": {
+        "p": "int64",
+        "q": "int64",
+        "a": "int64"
+      }
+    }
+  ],
+  "program_returned_successfully": true,
+  "source": "../verification/triangle_duffy_broad.py"
+}

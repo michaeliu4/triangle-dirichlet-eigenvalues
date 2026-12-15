@@ -1,0 +1,20 @@
+{
+  "source_sha256": "fbdf1b1c7aa3a475ae9bec5b063c06d1c4bc00b24570a839b5f44f2086768611",
+  "cpp_sha256": "140661c64b0986809729656a2064e4cb071f06e31a2d245a5d79b3b2b55f9488",
+  "program_returned_successfully": true,
+  "archive_sha256": "542fc5e1a58be48de181457b2a14dbcc7d67e05ef135d4b88b1afdd674944744",
+  "shape": [
+    3,
+    2,
+    801,
+    16,
+    20
+  ],
+  "dtype": "int64",
+  "scale": 1125899906842624,
+  "meaning": "Exact dyadic trial coefficients; integer U divided by scale. Load with allow_pickle=False.",
+  "kernel_input_sha256": "07c5f92ed84108f1d03624e6edc3d9b7ad3d4f476ca11a618c8a6cb2ab14337d",
+  "source": "../verification/thin_arm_extended.py",
+  "archive": "thin_arm_extended.npz",
+  "kernel_output": "thin_arm_extended-kernel.txt"
+}
